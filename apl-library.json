@@ -3,7 +3,7 @@
  "package": "lightsim2grid",
  "version": "1.0.0",
  "title": "مكتبة lightsim2grid للغة APL",
- "description": "مكتبة lightsim2grid للغة APL. كلمات عربية للغة APL تلف حزمة lightsim2grid.",
+ "description": "محاكاة شبكات الكهرباء بسرعة بأسماء عربية: إضافات الخوارزميات ومسار CMake.",
  "entry": "lightsim2grid_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
